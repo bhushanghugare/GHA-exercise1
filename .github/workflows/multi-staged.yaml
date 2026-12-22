@@ -1,4 +1,4 @@
-name: first-gha-project-deployment-exe-1
+name: multi-staged-gha-project-deployment-exe-1
 on:
   push:
     branches: [ main , workflow-dispatch ]
